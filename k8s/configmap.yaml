@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: microservices-ns
+data:
+  APP_ENV: "kubernetes"
+  APP_VERSION: "v1"
+  PRODUCT_SERVICE_URL: "http://product-service:8080"
